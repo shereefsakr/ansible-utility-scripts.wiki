@@ -30,7 +30,7 @@ to be able to run the ansible script you will have to run the following commands
 * Open Powershell as administrator
 * Run the following commands:
 
-      Install-PackageProvider chocolatey
+
       Set-ExecutionPolicy RemoteSigned
 
 * Download the following script and run it in Powershell as administrator [ConfigureRemotingForAnsible.ps1](https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1)
